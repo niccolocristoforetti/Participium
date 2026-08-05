@@ -1,6 +1,10 @@
 # Local IDE/editor state
 .idea/
 
+# macOS Finder metadata
+.DS_Store
+**/.DS_Store
+
 # Python virtual environments and caches
 .venv/
 src/.venv/
